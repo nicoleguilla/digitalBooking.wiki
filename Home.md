@@ -9,6 +9,7 @@ Para ver la aplicación funcionando hacer click aquí 💻
 27 años, vive en Buenos Aires, Argentina. Profesora superior de educación física e instructora de tae kwon-do. Actualmente dando clases de natación. 
 Interesada por la industria IT debido a crecer rodeada por familia de programadores e iniciada en el área en el año 2020 con cursos de Python y de programación web.
 Los roles desempeñados en el proyecto han sido:
+
 Sprint 1: 
 Frontend - Implementación template bloque buscador, evento de Header, implementación template general responsive.
 
@@ -243,9 +244,6 @@ Para el testing exploratorio, se tienen en cuenta caminos alternos y la perspect
 [Testing Exploratorio](https://docs.google.com/presentation/d/1oqRWRZ_gTioWJPpzdYnKBPaHBc46IDk3/edit?usp=sharing&ouid=100841053948482273357&rtpof=true&sd=true)  
 [Reporte de defectos](https://docs.google.com/spreadsheets/d/1_u-T4uQzetErefkicg4TgO7H_0F49i0Avy1LTRAhbGk/edit?usp=sharing)  
 [Reporte final testing](https://docs.google.com/document/d/12dAi4TEHz5JZ62LZTofpxCr--D1iYmvF/edit?usp=sharing&ouid=100841053948482273357&rtpof=true&sd=true)
-
-
-### **Para ver la aplicación funcionando hacer [click aquí](http://ec2-54-87-12-130.compute-1.amazonaws.com/)** 💻 
 
  [Presentación final](https://docs.google.com/presentation/d/1KSuy2z797Krwmyx1-TiIOBY1bU5ucUnQh1qalRqkjIs/edit?usp=sharing)
 
